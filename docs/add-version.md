@@ -76,3 +76,4 @@ A fetch that fails, or returns a payload in an unexpected shape, fails the run; 
 The scheduled run keeps one issue labelled `runtime-lifecycle` listing the versions past or near EOL, and comments on it when a version crosses into either. Versions past EOL keep being built; removing one is a separate decision.
 
 Pull requests need a GitHub App, because pull requests opened with the workflow's `GITHUB_TOKEN` don't trigger CI. Set the repository variable `RUNTIME_LIFECYCLE_APP_CLIENT_ID` and secret `RUNTIME_LIFECYCLE_APP_PRIVATE_KEY` for an app installed on this repository with Contents and Pull requests read/write; without them the workflow is report-only. Base-image patch bumps are not part of this workflow.
+
