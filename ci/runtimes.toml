@@ -113,7 +113,7 @@ test = "Serverless/PHP.php"
 
 [swift]
 entry = "Tests.swift"
-versions = ["6.2", "5.10", "5.9"]
+versions = ["6.2", "5.9", "5.10", "5.8"]
 commands = { install = "", start = "bash helpers/server.sh" }
 formatter = { prepare = "rm -rf SwiftFormat && git clone --depth 1 --branch 0.64.0 https://github.com/nicklockwood/SwiftFormat && cd SwiftFormat && swift build -c release && mv /mnt/code/SwiftFormat/.build/release/swiftformat /tmp/swiftformat && cd .. && rm -rf SwiftFormat", check = "/tmp/swiftformat . --lint --swiftversion 5.8", write = "/tmp/swiftformat . --verbose --swiftversion 5.8" }
 tools = "swift --version"
